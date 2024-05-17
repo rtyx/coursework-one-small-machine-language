@@ -11,12 +11,8 @@ import java.util.NoSuchElementException;
 import java.util.Scanner;
 
 import lombok.extern.java.Log;
+import sml.instructions.*;
 
-import sml.instructions.AddInstruction;
-import sml.instructions.DivInstruction;
-import sml.instructions.MulInstruction;
-import sml.instructions.SubInstruction;
-import sml.instructions.LinInstruction;
 /**
  * This class is the main translation mechanism.
  * <p>
