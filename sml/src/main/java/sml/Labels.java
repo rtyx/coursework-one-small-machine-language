@@ -11,7 +11,7 @@ import java.util.stream.IntStream;
  * called "labels", in the order in
  * which they were added to the list.
  *
- * @author KLM and xxx
+ * @author KLM and Rafael Toledano Illán
  */
 @ToString
 class Labels {

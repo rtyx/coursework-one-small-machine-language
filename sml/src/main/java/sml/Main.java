@@ -3,7 +3,7 @@ package sml;
 /**
  * This class represents the "driver" of the program
  *
- * @author KLM and xxx
+ * @author KLM and Rafael Toledano Illán
  */
 
 public final class Main {

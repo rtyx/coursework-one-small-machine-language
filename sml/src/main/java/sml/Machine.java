@@ -13,7 +13,7 @@ import java.util.List;
  * <p>
  * An instance contains 32 registers and methods to access and change them.
  *
- * @author KLM and xxx
+ * @author KLM and Rafael Toledano Illán
  */
 
 @Accessors(fluent = true)

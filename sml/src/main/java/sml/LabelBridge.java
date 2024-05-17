@@ -4,7 +4,7 @@ package sml;
  * This class represents the mechanism for accessing a label 
  * given that there is restricted access to the class
  *
- * @author KLM and xxx
+ * @author KLM and Rafael Toledano Illán
  */
 
 import lombok.AllArgsConstructor;

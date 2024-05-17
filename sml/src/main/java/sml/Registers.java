@@ -12,7 +12,7 @@ import java.util.Arrays;
  * An instance contains 32 registers and methods to access and change them
  * </p>
  *
- * @author KLM and xxx
+ * @author KLM and Rafael Toledano Illán
  */
 @ToString
 @EqualsAndHashCode

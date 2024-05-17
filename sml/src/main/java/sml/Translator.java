@@ -18,7 +18,7 @@ import sml.instructions.*;
  * <p>
  * The translator of a <b>S</b><b>M</b>al<b>L</b> program.
  *
- * @author KLM and xxx
+ * @author KLM and Rafael Toledano Illán
  */
  @Log
 public final class Translator {
