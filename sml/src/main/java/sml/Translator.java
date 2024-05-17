@@ -16,7 +16,7 @@ import sml.instructions.AddInstruction;
 import sml.instructions.DivInstruction;
 import sml.instructions.MulInstruction;
 import sml.instructions.SubInstruction;
-
+import sml.instructions.LinInstruction;
 /**
  * This class is the main translation mechanism.
  * <p>
@@ -123,6 +123,12 @@ public final class Translator {
                 s1 = scanInt();
                 s2 = scanInt();
                 return new DivInstruction(label, r, s1, s2);
+            }
+
+            case "lin" -> {
+                r = scanInt();
+                s1 = scanInt();
+                return new LinInstruction(label, r, s1);
             }
 
             // TODO: You have to write code here for the other instructions.
