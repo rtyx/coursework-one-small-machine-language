@@ -14,7 +14,7 @@ import java.util.stream.IntStream;
  * @author KLM and Rafael Toledano Illán
  */
 @ToString
-class Labels {
+public class Labels {
 	private final List<String> labels;
 
 	{
@@ -22,7 +22,7 @@ class Labels {
 	}
 
 	/**
-	 * Add label lab to this list and return it's number in the list (the first one
+	 * Add a label lab to this list and return it's number in the list (the first one
 	 * added is number 0) Precondition: the list has at most 49 entries
 	 *
 	 * @param lab the label to add
