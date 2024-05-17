@@ -1,0 +1,8 @@
+TEST-sml.instructions.BnzInstructionTest, 0, 5, 0
+TEST-sml.instructions.MulInstructionTest, 0, 5, 0
+TEST-sml.instructions.LinInstructionTest, 0, 5, 0
+TEST-sml.instructions.SubInstructionTest, 0, 6, 0
+TEST-sml.instructions.AddInstructionTest, 100, 2, 2
+TEST-sml.instructions.OutInstructionTest, 0, 5, 0
+TEST-sml.instructions.DivInstructionTest, 0, 6, 0
+Final grade: 0
