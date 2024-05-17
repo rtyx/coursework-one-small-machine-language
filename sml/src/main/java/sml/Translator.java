@@ -13,6 +13,7 @@ import java.util.Scanner;
 import lombok.extern.java.Log;
 
 import sml.instructions.AddInstruction;
+import sml.instructions.SubInstruction;
 
 /**
  * This class is the main translation mechanism.
@@ -99,6 +100,13 @@ public final class Translator {
                 s1 = scanInt();
                 s2 = scanInt();
                 return new AddInstruction(label, r, s1, s2);
+            }
+
+            case "sub" -> {
+                r = scanInt();
+                s1 = scanInt();
+                s2 = scanInt();
+                return new SubInstruction(label, r, s1, s2);
             }
 
             // TODO: You have to write code here for the other instructions.
