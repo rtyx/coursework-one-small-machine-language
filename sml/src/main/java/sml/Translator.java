@@ -127,6 +127,11 @@ public final class Translator {
                 return new LinInstruction(label, r, s1);
             }
 
+            case "out" -> {
+                r = scanInt();
+                return new OutInstruction(label, r);
+            }
+
             // TODO: You have to write code here for the other instructions.
 
             default -> System.out.println("Unknown instruction: " + opCode);
