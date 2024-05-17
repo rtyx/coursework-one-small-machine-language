@@ -21,10 +21,10 @@ import lombok.experimental.Accessors;
 public abstract class Instruction {
     @Getter
     @Setter
-    private String label;
+    protected String label;
     @Getter
     @Setter
-    private String opcode;
+    protected String opcode;
 
     public abstract void execute(Machine m);
 
