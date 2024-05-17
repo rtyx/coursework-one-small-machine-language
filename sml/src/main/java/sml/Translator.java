@@ -132,6 +132,12 @@ public final class Translator {
                 return new OutInstruction(label, r);
             }
 
+            case "bnz" -> {
+                r = scanInt();
+                var target = scan();
+                return new BnzInstruction(label, r, target);
+            }
+
             // TODO: You have to write code here for the other instructions.
 
             default -> System.out.println("Unknown instruction: " + opCode);
