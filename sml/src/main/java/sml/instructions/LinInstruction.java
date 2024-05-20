@@ -7,10 +7,10 @@ public class LinInstruction extends Instruction {
     private final int register;
     private final int value;
 
-    public LinInstruction(String label, int i1, int i2) {
+    public LinInstruction(String label, int register, int value) {
         super(label, "lin");
-        this.register = i1;
-        this.value = i2;
+        this.register = register;
+        this.value = value;
     }
 
     @Override

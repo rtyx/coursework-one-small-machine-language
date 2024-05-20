@@ -11,11 +11,11 @@ public class AddInstruction extends Instruction {
     private final int register1;
     private final int register2;
 
-    public AddInstruction(String label, int i1, int i2, int i3) {
+    public AddInstruction(String label, int result, int register1, int register2) {
         super(label, "add");
-        result = i1;
-        register1 = i2;
-        register2 = i3;
+        this.result = result;
+        this.register1 = register1;
+        this.register2 = register2;
     }
 
     @Override

@@ -8,11 +8,11 @@ public class DivInstruction extends Instruction {
     private final int register1;
     private final int register2;
 
-    public DivInstruction(String label, int i1, int i2, int i3) {
+    public DivInstruction(String label, int result, int register1, int register2) {
         super(label, "div");
-        this.result = i1;
-        this.register1 = i2;
-        this.register2 = i3;
+        this.result = result;
+        this.register1 = register1;
+        this.register2 = register2;
     }
 
     @Override
