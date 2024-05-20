@@ -3,6 +3,7 @@
 /gradle/wrapper/gradle-wrapper.properties
 **/build/*
 /!gradle-wrapper.jar
+*/.gradle/**
 
 # IntelliJ IDEA
 *.iws
@@ -39,5 +40,4 @@ hs_err_pid*
 .vscode/
 .codio/
 .idx/
-.gradle/**
 .gradle/
