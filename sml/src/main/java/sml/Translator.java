@@ -86,15 +86,16 @@ public final class Translator {
     // The input line should consist of an SML instruction, with its label already removed.
     // Translate line into an instruction with label "label" and return the instruction.
     public Instruction getInstruction(final String label) {
-        int s1; // Possible operands of the instruction
+        /*int s1; // Possible operands of the instruction
         int s2;
-        int r;
+        int r;*/
 
         if (line.equals("")) {
             return null;
         }
         var opCode = scan();
 
+        /*
         switch (opCode) {
             case "add" -> {
                 r = scanInt();
@@ -144,9 +145,10 @@ public final class Translator {
             default -> System.out.println("Unknown instruction: " + opCode);
         }
         return null; // FIX THIS
+        */
 
         // In the second phase you will replace the switch with...
-        // return returnInstruction(label, opCode);
+         return returnInstruction(label, opCode);
     }
 
     /*
@@ -211,15 +213,26 @@ public final class Translator {
         return null; // bad!!!
     }
 
-    private Constructor findConstructor(Class cl) {
-        Constructor cons = null;
-        // TODO
+    private Constructor<?> findConstructor(Class<?> cl) {
+        for (Constructor<?> cons : cl.getConstructors()) {
+            if (cons.getParameterCount() > 1 && cons.getParameterTypes()[0] == String.class) {
+                return cons;
+            }
+        }
         return null;
     }
 
-    private Object[] argsForConstructor(Constructor cons, String label) {
-        Object[] argsArray = null;
-        // TODO
-        return null;
+    private Object[] argsForConstructor(Constructor<?> cons, String label) {
+        var parameterTypes = cons.getParameterTypes();
+        Object[] argsArray = new Object[parameterTypes.length];
+        argsArray[0] = label; // the first parameter is always the label
+        for (int i = 1; i < parameterTypes.length; i++) {
+            if (parameterTypes[i] == int.class) {
+                argsArray[i] = scanInt();
+            } else if (parameterTypes[i] == String.class) {
+                argsArray[i] = scan();
+            }
+        }
+        return argsArray;
     }
 }
