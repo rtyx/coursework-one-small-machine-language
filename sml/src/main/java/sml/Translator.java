@@ -203,7 +203,7 @@ public final class Translator {
 
         // find the correct constructor
         Constructor cons = findConstructor(clazz);
-        var objArray = argsForConstructor(null, label);
+        var objArray = argsForConstructor(cons, label);
 
         try {
             return (Instruction) cons.newInstance(objArray); // create an instance with the ctor args
