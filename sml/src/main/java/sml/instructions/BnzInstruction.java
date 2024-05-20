@@ -18,13 +18,10 @@ public class BnzInstruction extends Instruction {
 
     @Override
     public void execute(Machine m) {
-        if (m.registers().register(register) != 0) {
-            int targetIndex = m.labels().indexOf(targetLabel);
-            if (targetIndex != -1) {
-                m.pc(targetIndex);
-            } else {
-                throw new IllegalArgumentException("Target label not found: " + targetLabel);
-            }
+        int value = m.registers().register(register);
+        if (value != 0) {
+            int targetAddress = Instruction.labelBridge.resolveLabel(targetLabel);
+            m.pc(targetAddress);
         }
     }
 

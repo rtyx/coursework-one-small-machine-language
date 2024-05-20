@@ -26,6 +26,10 @@ public abstract class Instruction {
     @Setter
     protected String opcode;
 
+    @Getter
+    @Setter
+    protected static LabelBridge labelBridge;
+
     public abstract void execute(Machine m);
 
 }
