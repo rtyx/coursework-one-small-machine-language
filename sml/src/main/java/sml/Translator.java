@@ -33,7 +33,7 @@ public final class Translator {
 
     public Translator(final String file) {
         fileName = PATH + file;
-        Instruction.labelBridge(new LabelBridge());
+        Instruction.labelBridge(new LabelBridge(new Labels()));
     }
 
     // translate the small program in the file into lab (the labels) and
@@ -65,7 +65,7 @@ public final class Translator {
                     var ins = getInstruction(label);
                     if (ins != null) {
                         lab.addLabel(label);
-                        Instruction.labelBridge.addLabel(label, prog.size());
+                        Instruction.labelBridge.addLabel(label);
                         prog.add(ins);
                     }
                 }

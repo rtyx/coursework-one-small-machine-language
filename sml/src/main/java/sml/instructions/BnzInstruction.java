@@ -20,7 +20,7 @@ public class BnzInstruction extends Instruction {
     public void execute(Machine m) {
         int value = m.registers().register(register);
         if (value != 0) {
-            int targetAddress = Instruction.labelBridge.resolveLabel(targetLabel);
+            int targetAddress = labelBridge.resolveLabel(targetLabel);
             m.pc(targetAddress);
         }
     }

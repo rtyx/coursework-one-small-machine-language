@@ -1,13 +1,7 @@
 package sml;
 
-import lombok.AllArgsConstructor;
 import lombok.EqualsAndHashCode;
 import lombok.ToString;
-
-import java.util.HashMap;
-import java.util.Map;
-
-import static lombok.AccessLevel.PUBLIC;
 
 /**
  * This class represents the mechanism for accessing a label
@@ -17,40 +11,47 @@ import static lombok.AccessLevel.PUBLIC;
  */
 @EqualsAndHashCode
 @ToString
-@AllArgsConstructor(access = PUBLIC)
-
 public class LabelBridge {
-    private final Map<String, Integer> labelAddresses = new HashMap<>();
+    private final Labels labels;
 
     /**
-     * Adds a new label with its corresponding address.
+     * Constructs a LabelBridge with associated Labels.
      *
-     * @param label   The label to add.
-     * @param address The address associated with the label.
+     * @param labels The Labels object associated with this bridge.
      */
-    public void addLabel(String label, int address) {
-        labelAddresses.put(label, address);
+    public LabelBridge(Labels labels) {
+        this.labels = labels;
     }
 
     /**
-     * Resolves the address of a given label.
+     * Resolves the index of a given label.
      *
      * @param label The label to resolve.
-     * @return The address associated with the label.
+     * @return The index of the label.
      * @throws IllegalArgumentException if the label does not exist.
      */
     public int resolveLabel(String label) {
-        Integer address = labelAddresses.get(label);
-        if (address == null) {
+        int index = labels.indexOf(label);
+        if (index == -1) {
             throw new IllegalArgumentException("Label not found: " + label);
         }
-        return address;
+        return index;
+    }
+
+    /**
+     * Adds a new label and returns its index in the Labels list.
+     *
+     * @param label The label to add.
+     * @return The index of the newly added label.
+     */
+    public int addLabel(String label) {
+        return labels.addLabel(label);
     }
 
     /**
      * Resets the labels.
      */
     public void reset() {
-        labelAddresses.clear();
+        labels.reset();
     }
 }
