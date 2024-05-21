@@ -38,6 +38,10 @@ hs_err_pid*
 .idea/
 .eclipse/
 .vscode/
-.codio/
 .idx/
 .gradle/
+
+# Codio
+.codio/
+.codio
+.settings
