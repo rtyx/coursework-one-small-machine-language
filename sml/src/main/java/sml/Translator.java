@@ -141,7 +141,6 @@ public final class Translator {
 
             default -> System.out.println("Unknown instruction: " + opCode);
         }
-        return null; // FIX THIS
         */
 
         // In the second phase you will replace the switch with...
