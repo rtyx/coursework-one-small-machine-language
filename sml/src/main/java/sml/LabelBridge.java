@@ -47,11 +47,4 @@ public class LabelBridge {
     public int addLabel(String label) {
         return labels.addLabel(label);
     }
-
-    /**
-     * Resets the labels.
-     */
-    public void reset() {
-        labels.reset();
-    }
 }
