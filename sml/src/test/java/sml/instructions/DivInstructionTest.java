@@ -11,7 +11,7 @@ import sml.Registers;
 /**
  * Tests for the "div" instruction of the SML machine
  *
- * @author XXX
+ * @author Rafael Toledano Illán
  */
 class DivInstructionTest {
     private Machine m;

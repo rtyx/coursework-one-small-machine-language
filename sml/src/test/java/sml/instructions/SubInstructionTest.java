@@ -11,7 +11,7 @@ import sml.Registers;
 /**
  * Tests for the "sub" instruction of the SML machine
  *
- * @author XXX
+ * @author Rafael Toledano Illán
  */
 class SubInstructionTest {
     private Machine m;

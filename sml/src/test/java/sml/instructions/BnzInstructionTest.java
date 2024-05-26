@@ -12,7 +12,7 @@ import sml.Registers;
 /**
  * Tests for the "bnz" instruction of the SML machine
  *
- * @author XXX
+ * @author Rafael Toledano Illán
  */
 class BnzInstructionTest {
     private Machine m;

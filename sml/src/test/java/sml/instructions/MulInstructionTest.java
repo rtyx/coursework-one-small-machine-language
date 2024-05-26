@@ -11,7 +11,7 @@ import sml.Registers;
 /**
  * Tests for the "mul" instruction of the SML machine
  *
- * @author XXX
+ * @author Rafael Toledano Illán
  */
 class MulInstructionTest {
     private Machine m;

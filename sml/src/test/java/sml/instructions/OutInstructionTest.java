@@ -15,7 +15,7 @@ import java.nio.charset.StandardCharsets;
 /**
  * Tests for the "out" instruction of the SML machine
  *
- * @author XXX
+ * @author Rafael Toledano Illán
  */
 class OutInstructionTest {
     private final PrintStream originalOut = System.out;
