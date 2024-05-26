@@ -1,6 +1,7 @@
 package sml.instructions;
 
 import sml.Instruction;
+import sml.LabelBridge;
 import sml.Machine;
 
 /**
@@ -20,6 +21,7 @@ public class BnzInstruction extends Instruction {
     public void execute(Machine m) {
         int value = m.registers().register(register);
         if (value != 0) {
+            LabelBridge labelBridge = new LabelBridge(m.labels());
             int targetAddress = labelBridge.resolveLabel(targetLabel);
             m.pc(targetAddress);
         }
