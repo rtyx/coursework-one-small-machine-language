@@ -14,7 +14,7 @@ public class OutInstruction extends Instruction {
     @Override
     public void execute(Machine m) {
         var value = m.registers().register(register);
-        System.out.println("Output from register " + register + ": " + value);
+        System.out.println(value);
     }
 
     @Override
